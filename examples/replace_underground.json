@@ -1,0 +1,22 @@
+{
+  "world": {
+    "save_name": "TestWorld",
+    "dimension": "overworld"
+  },
+  "operations": [
+    {
+      "op": "replace_blocks",
+      "from": ["minecraft:stone", "minecraft:deepslate"],
+      "to": {
+        "name": "minecraft:gold_block"
+      },
+      "y_min": -64,
+      "y_max": 0,
+      "skip_containers": true
+    }
+  ],
+  "limits": {
+    "max_blocks": 500000,
+    "max_regions": 64
+  }
+}

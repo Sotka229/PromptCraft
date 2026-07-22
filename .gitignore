@@ -1,0 +1,48 @@
+# --- секреты и локальная конфигурация ---
+.env
+.env.local
+*.key
+*.pem
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# --- виртуальные окружения ---
+.venv/
+venv/
+env/
+
+# --- кэши и индексы (генерируются при первом запуске) ---
+knowledge/.cache/
+.cache/
+chroma_*/
+*.sqlite3
+*.pickle
+
+# --- сторонние данные, НЕ подлежащие публикации ---
+# чужие схематики (работы других авторов) и корпус структур osu.ai
+knowledge/schematics/
+*.schem
+*.nbt
+_index.jsonl
+
+# --- артефакты работы с мирами ---
+*.mca
+*.bak
+saves/
+schematics_out/
+
+# --- IDE / ОС ---
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
